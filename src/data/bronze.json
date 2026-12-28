@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "github": {
     "location": "Abu Dhabi",
     "affiliation": "Zayed University",
@@ -9,11 +9,11 @@
     "languages": [
       {
         "name": "Python",
-        "share": 61.4
+        "share": 61.6
       },
       {
         "name": "TypeScript",
-        "share": 12.3
+        "share": 12
       },
       {
         "name": "HTML",
@@ -21,7 +21,7 @@
       },
       {
         "name": "C",
-        "share": 6.6
+        "share": 6.7
       },
       {
         "name": "JavaScript",
@@ -42,7 +42,7 @@
     ]
   },
   "identities": "^(Sufi-to|Tomas Teclehaimanot|Tomas Debrezion|Tomas Tecle)$",
-  "totalCommits": 1336,
+  "totalCommits": 1337,
   "repos": [
     {
       "repo": "Sufi-to/alx-system_engineering-devops",
@@ -264,7 +264,7 @@
     {
       "repo": "Sufi-to/portfolio-web",
       "stratum": "web",
-      "commits": 10,
+      "commits": 11,
       "first": "2026-10-26",
       "last": "2026-11-11"
     }
@@ -672,7 +672,7 @@
     {
       "month": "2026-11",
       "systems": 0,
-      "web": 8,
+      "web": 9,
       "ai": 0,
       "repos": [
         "portfolio-web"
